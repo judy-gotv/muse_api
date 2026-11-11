@@ -10,7 +10,6 @@
 
 将 **[muse.ai](https://muse.ai/)** 网页端的前沿多模态能力逆向工程封装为标准的 **OpenAI 兼容 RESTful API**。通过无头浏览器 CDP 协议穿透、热备 WebSocket 隧道复用与动态 Session 管理，原生支持文本对话（2~3 秒级流式首字响应）、文生图、图生图编辑、文生视频、首帧图生视频，并提供多账号池亲和轮转、双层全自动保活（48 小时 VM 续租 + 原生 One-Tap 30/90 天静默免密续签），以及配套 Chrome 一键导号扩展。
 
-> 📦 本仓库是上游 [czg86389-hub/muse2api](https://github.com/czg86389-hub/muse2api) 的同步镜像：每 6 小时自动同步代码、Release 与镜像，预构建镜像见 [ghcr.io/judy-gotv/muse_api](https://github.com/judy-gotv/muse_api/pkgs/container/muse_api)。原作者与贡献者见下方致谢。
 
 ---
 
