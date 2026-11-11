@@ -141,8 +141,8 @@ Extension 1.0.3 requires a manual reload in every browser profile. Update checks
 
 1. **克隆代码并进入目录**：
    ```bash
-   git clone https://github.com/czg86389-hub/muse2api.git
-   cd muse2api
+   git clone https://github.com/judy-gotv/muse_api.git
+   cd muse_api
    ```
 
 2. **配置环境变量（可选）**：
@@ -160,6 +160,12 @@ Extension 1.0.3 requires a manual reload in every browser profile. Update checks
 
 4. **访问管理面板**：
    通过受信任的 HTTPS 地址或本机隧道打开 `/admin`，在面板粘贴密钥并保存。不要将密钥写入 URL。
+
+   预构建镜像（GitHub Packages / GHCR，每次推送 main 自动构建）也可以直接拉取，不用本地构建：
+   ```bash
+   docker pull ghcr.io/judy-gotv/muse_api:latest
+   docker run -d --name muse2api -p 18610:18610 -v ./data:/app/data ghcr.io/judy-gotv/muse_api:latest
+   ```
 
 ---
 
